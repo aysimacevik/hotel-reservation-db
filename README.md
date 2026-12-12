@@ -38,4 +38,9 @@ A hotel reservation and management application developed for a Database Manageme
 
 ## 🗂️ Database Schema
 `Hotels` → `Rooms` → `Reservations` ← `Customers`, and `Reservations` → `Payments`.
-ER/EER diagrams are in the `docs/` folder.
+
+### ER Diagram
+![ER Diagram](docs/er_diagram.png)
+
+### EER Diagram
+![EER Diagram](docs/eer_diagram.png)
